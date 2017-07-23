@@ -39,7 +39,7 @@ F0001 - Login Funktionalität
 
 ## Wo findet man die letzte Ticketnummer?
 
-Einfach in den Spalten nach der letzten Nummer der Kategorie suchen. Auf jeden Fall in die Done Kategorie schauen! 
+Steht nach dem Erstellen dabei (#13 usw.). Ticketnummern sind jeweils eindeutig und werden nicht nach Kategorie unterschieden! 
 
 ## Wer darf Tickets anlegen?
 
