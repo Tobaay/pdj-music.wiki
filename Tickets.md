@@ -43,4 +43,4 @@ Einfach in den Spalten nach der letzten Nummer der Kategorie suchen. Auf jeden F
 
 ## Wer darf Tickets anlegen?
 
-Grundsätzlich jeder. Bei Fragen oder Unsicherheit an https://github.com/Tobaay wenden
+Grundsätzlich jeder. Bei Fragen oder Unsicherheit an [Tobaay](https://github.com/Tobaay) wenden. Bitte auf eindeutigkeit der Ticketnummer achten!
