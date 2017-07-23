@@ -40,3 +40,7 @@ F0001 - Login Funktionalität
 ## Wo findet man die letzte Ticketnummer?
 
 Einfach in den Spalten nach der letzten Nummer der Kategorie suchen. Auf jeden Fall in die Done Kategorie schauen! 
+
+## Wer darf Tickets anlegen?
+
+Grundsätzlich jeder. Bei Fragen oder Unsicherheit an https://github.com/Tobaay wenden
