@@ -19,3 +19,8 @@ Es gibt Notes und Issues. Notes haben den Nachteil, dass es keinen eigenen Chat 
 
 * Schritt 1 - Das Ticket auf in progress ziehen
 * Schritt 2 - Issue öffnen und rechts bei asignees klicken und sich selbst zuweisen
+
+## Welche Arten von Tickets gibt es?
+
+* (F)eatures - neue Funktionalität (beinhaltet auch immer Unit Tests und unter umständen Integration/UI-Tests)
+* (T)est - Wenn jemandem auffällt, dass Tests zu einer oder mehreren Klassen fehlen, kann er ein Test-Ticket anlegen. Diese Art des Tickets ist unter allen Umständen zu vermeiden und sollte die absolute Ausnahme sein! Bei Abnahme Diskussion mit dem Team, warum dieses Ticket notwendig war.
