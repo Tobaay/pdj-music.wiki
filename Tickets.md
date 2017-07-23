@@ -37,4 +37,6 @@ Tickets werden grundlegend immer gleich formatiert:
 
 F0001 - Login Funktionalität
 
-## Wo findet man die Ticketnummer?
+## Wo findet man die letzte Ticketnummer?
+
+Einfach in den Spalten nach der letzten Nummer der Kategorie suchen. Auf jeden Fall in die Done Kategorie schauen! 
