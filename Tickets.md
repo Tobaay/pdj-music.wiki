@@ -9,7 +9,7 @@ In der Repository Ansicht in Github unter Projects und dann im jeweiligen Projek
 * Open - das Ticket ist niemandem zugewiesen
 * in progress - das Ticket ist in Arbeit
 * in test - das Ticket befindet sich in der Testphase und muss von mindestens einem weitern Teammitglied getestet werden
-* done - abnahme nur durch einen oder mehrere Tester (niemals selbst eigenes Ticket auf done ziehen!)
+* done - (Kategorie) - abgeschlossen. Abnahme nur durch einen oder mehrere Tester (niemals selbst eigenes Ticket auf done ziehen!)
 
 ## Warum heißt ein Ticket in Github issue?
 
@@ -26,3 +26,15 @@ Es gibt Notes und Issues. Notes haben den Nachteil, dass es keinen eigenen Chat 
 * **(T)est** - Wenn jemandem auffällt, dass Tests zu einer oder mehreren Klassen fehlen, kann er ein Test-Ticket anlegen. Diese Art des Tickets ist unter allen Umständen zu vermeiden und sollte die absolute Ausnahme sein! Bei Abnahme Diskussion mit dem Team, warum dieses Ticket notwendig war.
 * **(W)artung** - Dies sind allfällige Tickets für diverse Dinge: Bugs, Automatisierung, Backups, etc. Auch Refactoring fällt unter diese Kategorie. Hier selbes Spiel wie bei Test-Tickets. Warum notwendig? Mit Team klären!
 * **(D)esign** - Diese Art von Ticket lässt sich nicht so einfach testen wie die anderen Kategorien. Beinhaltet Mockups, Logos und andere Dinge, die z.B. mit Photoshop erstellt werden.
+
+## Aussehen eines Tickets:
+
+Tickets werden grundlegend immer gleich formatiert:
+
+* Anfangsbuchstabe der Ticketart - F
+* Ticketnummer - 0001
+* Titel - Login Funktionalität
+
+F0001 - Login Funktionalität
+
+## Wo findet man die Ticketnummer?
