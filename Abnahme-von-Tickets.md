@@ -2,7 +2,7 @@
 
 ## Regeln sind wichtig
 
-Nur durch gegenseitige Kontrolle können Clean-Code Regelungen eingehalten werden. Schon jetzt zu Beginn sind die Files ein Chaos und Refactoring ist geplant. Ist zwar nur mein Verdienst, aber jemand muss mal anfangen und die ersten Sources rausstampfen. Im Grunde ist die kein Problem, da ich alles wieder aufräume, aber man kann nicht grundsätzlich davon ausgehen.
+Nur durch gegenseitige Kontrolle können Clean-Code Regelungen eingehalten werden. Schon jetzt zu Beginn sind die Files ein Chaos und Refactoring ist geplant. Ist zwar nur mein Verdienst, aber jemand muss mal anfangen und die ersten Sources rausstampfen. Im Grunde ist dies kein Problem, da ich alles wieder aufräume, aber man kann nicht grundsätzlich davon ausgehen.
 
 ## Die wichtigsten Punkte
 
