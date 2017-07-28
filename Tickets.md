@@ -44,3 +44,5 @@ Steht nach dem Erstellen dabei (#13 usw.). Ticketnummern sind jeweils eindeutig 
 ## Wer darf Tickets anlegen?
 
 Grundsätzlich jeder. Bei Fragen oder Unsicherheit an [Tobaay](https://github.com/Tobaay) wenden. Bitte auf Eindeutigkeit der Ticketnummer achten!
+
+![](http://m.memegen.com/r2heiy.jpg)
