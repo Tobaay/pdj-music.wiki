@@ -26,3 +26,5 @@ Niemand meint es böse. Nur durch Feedback werden wir besser und es erhöht auch
 ## Ablage von fertigen Tickets
 
 Issue in die entsprechende Done Kategorie ziehen und darauf achten, dass die liste abwärts sortiert ist. Damit sind die neuesten tickets oben
+
+![](https://cdn.meme.am/cache/instances/folder680/400x/47513680.jpg)
