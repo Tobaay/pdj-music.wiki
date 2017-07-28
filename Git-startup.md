@@ -18,4 +18,5 @@ Es wird empfohlen unter C: einen Ordner "Projekte" anzulegen
 * git commit     - fasst änderungen lokal zusammen      
 * git push       - schreibt commits auf server	       
 * git pull       - lädt änderungen im branch	        	
-		     
+		  
+![](https://www.mememaker.net/static/images/memes/3629643.jpg)   
