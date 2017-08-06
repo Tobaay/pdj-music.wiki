@@ -1,6 +1,6 @@
 # Ihhh Literatur
 
-Okay, nennen wir es Lesestoff. Oder nein, sagen wir Nachschlagwerk. Dann sind wir bei einem beliebteren Wort angekommen, welches die meisten jungen Leute nicht sofort in die Flucht stößt. Die folgenden Bücher sind Empfehlungen für die Arbeit im Projekt. Nach dem Bindestrich steht jeweils von wem man das Buch erhalten kann und in welcher Fassung
+Okay, nennen wir es Lesestoff. Oder nein, sagen wir Nachschlagwerk. Dann sind wir bei einem beliebteren Wort angekommen, welches die meisten jungen Leute nicht sofort in die Flucht jagt. Die folgenden Bücher sind Empfehlungen für die Arbeit im Projekt. Nach dem Bindestrich steht jeweils von wem man das Buch erhalten kann und in welcher Fassung
 
 * Java ist auch eine Insel                   - Tobaay               - Buch, Ebook
 * Professionell entwickeln mit Java EE 7     - Tobaay               - Buch, Ebook
