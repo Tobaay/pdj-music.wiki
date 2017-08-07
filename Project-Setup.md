@@ -24,6 +24,10 @@ https://mariadb.org/
 
 installieren, dann heidiSQL öffnen.
 
+## Libraries
+
+Finden sich in im Projekt-Onedrive in einem Ordner "libraries". Bitte darauf achten diesen zu aktualisieren wenn neue jars eingebunden werden.
+
 ## Zusätzliches:			            
 
 * ein ordentlicher Browser (bitte kein IE)  
