@@ -14,6 +14,8 @@ Nur durch gegenseitige Kontrolle können Clean-Code Regelungen eingehalten werde
 * Integration Tests - nicht immer möglich. Bei Tobaay nachfragen
 * auf Abhängigkeiten zu anderen Tickets achten. Bei dieser größe von projekt nicht so häufig
 * wenn möglich durch 2 Leute abnehmen lassen (kein muss)
+* Potenzielle neue libraries abklären und in den Onedrive Ordner kopieren lassen
+* Neue Libraries dem Rest des Teams mitteilen
 
 ## Abnehmer
 
