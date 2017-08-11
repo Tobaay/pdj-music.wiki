@@ -4,4 +4,4 @@ Diese Applikation soll DJs helfen sich zu präsentieren und ihnen dabei die Mög
 
 ## Wissen über das Projekt
 
-Dieses Wiki soll zum teaminternen Austausch zwischen den Entwicklern beitragen und die am häufigsten gestellten Fragen beantworten. Jeder kann mich zur Erstellung einer Seite anregen und Content schicken.
+Dieses Wiki soll zum teaminternen Austausch zwischen den Entwicklern beitragen und die am häufigsten gestellten Fragen beantworten. Jeder kann Tobaay zur Erstellung einer Seite anregen oder selbst eine erstellen.
