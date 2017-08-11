@@ -15,7 +15,7 @@
 
 ## Testen
 
-### [automatisiertes Testen](https://github.com/Tobaay/pdj-music/wiki/Automatisiertes-Testen)
+### [Automatisiertes Testen](https://github.com/Tobaay/pdj-music/wiki/Automatisiertes-Testen)
 
 ## Designrichtlinien
 
