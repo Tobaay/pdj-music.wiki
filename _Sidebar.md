@@ -10,6 +10,8 @@
 
 ## Organisation
 
+### [Abnahme von Tickets](https://github.com/Tobaay/pdj-music/wiki/Abnahme-von-Tickets)
+
 ## Designrichtlinien
 
 ### [Farbrichtlinien](https://github.com/Tobaay/pdj-music/wiki/Farbrichtlinien)
