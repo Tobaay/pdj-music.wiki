@@ -6,6 +6,8 @@
 
 ### [Git start](https://github.com/Tobaay/pdj-music/wiki/Git-startup)
 
+### [Lesestoff](https://github.com/Tobaay/pdj-music/wiki/Empfohlene-Literatur)
+
 ## Organisation
 
 ## Designrichtlinien
