@@ -9,6 +9,7 @@
 
 ## Organisation
 
+### [Tickets und ihr Nutzen](https://github.com/Tobaay/pdj-music/wiki/Tickets)
 ### [Abnahme von Tickets](https://github.com/Tobaay/pdj-music/wiki/Abnahme-von-Tickets)
 
 ## Designrichtlinien
