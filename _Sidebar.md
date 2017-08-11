@@ -13,6 +13,10 @@
 ### [Abnahme von Tickets](https://github.com/Tobaay/pdj-music/wiki/Abnahme-von-Tickets)
 ### [Branches](https://github.com/Tobaay/pdj-music/wiki/Branches)
 
+## Testen
+
+### [automatisiertes Testen](https://github.com/Tobaay/pdj-music/wiki/Automatisiertes-Testen)
+
 ## Designrichtlinien
 
 ### [Farbrichtlinien](https://github.com/Tobaay/pdj-music/wiki/Farbrichtlinien)
