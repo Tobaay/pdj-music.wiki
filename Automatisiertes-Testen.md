@@ -1,6 +1,6 @@
 # Der Test und die jungfräuliche Software
 
-Testen ist ein geradezu unerschöpfliches Thema in der Softwareentwicklung. Manche hassen es und anderen würden am liebsten ihre Spring und Hibernate Konfigurationsdateien mit Unit-Tests abdecken. So weit zu gehen ist Schwachsinn, doch hat die Liebe solcher Fanatiker doch den richtigen Fokus. Denn ein sinnvoller automatisierter Test sichert Softwarequalität auch nach hunderten Commits.
+Testen ist ein geradezu unerschöpfliches Thema in der Softwareentwicklung. Manche hassen es und andere würden am liebsten ihre Spring und Hibernate Konfigurationsdateien mit Unit-Tests abdecken. So weit zu gehen ist Schwachsinn, doch hat die Liebe solcher Fanatiker doch den richtigen Fokus. Denn ein sinnvoller automatisierter Test sichert Softwarequalität auch nach hunderten Commits.
 
 ## An der Quelle schnüffeln
 
